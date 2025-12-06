@@ -1,0 +1,212 @@
+@import "../../mixin/mixin.scss";
+
+.homebanner-section {
+    position: relative;
+    padding: 70px 0;
+    height: 100%;
+    min-height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    
+
+    .banner-image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+
+        figure {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            img {
+                width: 100%;
+            height: 100%;
+                object-fit: cover;
+            }
+        }
+
+
+    }
+
+    .homeswiper {
+        .swiper-slide {
+            opacity: 0 !important;
+
+            .content-area {
+
+                .link_wrapper,
+                .description,
+                .title {
+                    overflow: hidden;
+                    max-width: 960px;
+                    
+                    span {
+                        display: block;
+                        opacity: 0;
+                        transform: translateY(40px);
+                    }
+                }
+                .description{
+                    max-width: 600px;
+                }
+            }
+        }
+
+        .swiper-slide-active {
+            opacity: 1 !important;
+
+            .content-area {
+
+                .link_wrapper,
+                .description,
+                .title {
+                    overflow: hidden;
+
+                    span {
+                        display: block;
+                        opacity: 1;
+                        transform: translateY(0px);
+                    }
+                }
+            }
+        }
+    }
+
+    .content_wrap {
+        position: relative;
+
+        .rounded-text {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            max-width: 80px;
+            height: 100%;
+            align-items: flex-end;
+            display: none;
+
+            @include min(992) {
+                max-width: 100px;
+                display:flex;
+            }
+
+             @include min(1200) {
+                max-width: 160px;
+
+            }
+
+            figure {
+                padding-bottom: 100%;
+                width: 100%;
+
+                img {
+                    animation: rotateanim linear 8s infinite;
+                    transform-origin: center;
+                }
+            }
+        }
+    }
+
+    .content-area {
+        text-align: center;
+        width: 100%;
+        margin-inline: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        @include min(992) {
+            max-width: 700px;
+        }
+
+        @include min(1400) {
+            max-width: 1000px;
+        }
+
+
+        .title {
+            font-size: 42px;
+            margin-bottom: 15px;
+            font-weight: 800;
+
+            @include min(992) {
+                font-size: 65px;
+            }
+
+            @include min(1200) {
+                font-size: 80px;
+            }
+
+            @include min(1600) {
+                font-size: 122px;
+
+            }
+        }
+
+        .description {
+            font-size: 20px;
+            font-weight: 500;
+            text-align: center;
+            margin-bottom: 30px;
+            max-width: 80%;
+
+            @include min(992) {
+                font-size: 25px;
+            }
+
+            @include min(1200) {
+                font-size: 28px;
+            }
+
+            @include min(1600) {
+                font-size: 36px;
+                max-width: 75%;
+
+            }
+
+            span {
+                transition-delay: 0.2s !important;
+            }
+
+        }
+
+        .link_wrapper {
+
+            span,
+            a {
+                transition-delay: 0.25s !important;
+
+            }
+        }
+
+
+
+        .link_wrapper,
+        .description,
+        .title {
+            overflow: hidden;
+
+            span {
+                display: block;
+                opacity: 0;
+                transform: translateY(40px);
+                transition: all ease 0.8s;
+            }
+        }
+    }
+}
+
+@keyframes rotateanim {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}

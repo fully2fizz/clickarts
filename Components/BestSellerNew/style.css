@@ -1,0 +1,102 @@
+.bestSellerNew {
+  padding: 50px 0;
+  position: relative;
+  overflow: hidden;
+}
+@media (min-width: 1200px) {
+  .bestSellerNew {
+    padding: 100px 0;
+  }
+}
+.bestSellerNew .title {
+  margin-bottom: 25px;
+}
+@media (min-width: 1200px) {
+  .bestSellerNew .title {
+    margin-bottom: 50px;
+  }
+}
+.bestSellerNew .title h2 {
+  font-size: 28px;
+  color: #000;
+  font-weight: bold;
+  text-align: center;
+}
+@media (min-width: 991px) {
+  .bestSellerNew .title h2 {
+    font-size: 32px;
+  }
+}
+@media (min-width: 1200px) {
+  .bestSellerNew .title h2 {
+    font-size: 40px;
+  }
+}
+.bestSellerNew .sellerGrid {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+@media (min-width: 568px) {
+  .bestSellerNew .sellerGrid {
+    -ms-grid-columns: 1fr 24px 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
+@media (min-width: 991px) {
+  .bestSellerNew .sellerGrid {
+    -ms-grid-columns: 1fr 40px 1fr 40px 1fr;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+}
+.bestSellerNew .sellerGrid > div {
+  text-align: center;
+}
+.bestSellerNew .sellerGrid .gridImage {
+  margin-bottom: 20px;
+}
+.bestSellerNew .sellerGrid .gridImage figure {
+  position: relative;
+  padding-bottom: 62%;
+  margin: 0;
+  overflow: hidden;
+}
+.bestSellerNew .sellerGrid .gridImage figure img {
+  border-radius: 10px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -webkit-transition: all ease 0.3s;
+  transition: all ease 0.3s;
+  will-change: transform;
+}
+@media (min-width: 1200px) {
+  .bestSellerNew .sellerGrid .gridImage figure img {
+    border-radius: 30px;
+  }
+}
+.bestSellerNew .sellerGrid .gridImage figure img:hover {
+  -webkit-transform: scale(1.05);
+          transform: scale(1.05);
+}
+.bestSellerNew .sellerGrid .cardTitle {
+  margin: 0 auto;
+}
+.bestSellerNew .sellerGrid .cardTitle h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+}
+@media (min-width: 1200px) {
+  .bestSellerNew .sellerGrid .cardTitle h4 {
+    font-size: 22px;
+  }
+}

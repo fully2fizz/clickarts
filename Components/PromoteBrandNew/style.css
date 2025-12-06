@@ -1,0 +1,178 @@
+.PromoteBrandNew {
+  position: relative;
+}
+.PromoteBrandNew .cardWrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  background-color: #B5A77D;
+  border-radius: 15px;
+  gap: 40px;
+  padding: 22px 32px;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+@media (min-width: 991px) {
+  .PromoteBrandNew .cardWrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    gap: 100px;
+    border-radius: 30px;
+    padding: 46px 54px;
+  }
+}
+.PromoteBrandNew .cardWrapper .cardContent h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 10px;
+}
+@media (min-width: 1200px) {
+  .PromoteBrandNew .cardWrapper .cardContent h2 {
+    font-size: 32px;
+  }
+}
+@media (min-width: 1560px) {
+  .PromoteBrandNew .cardWrapper .cardContent h2 {
+    font-size: 48px;
+  }
+}
+.PromoteBrandNew .cardWrapper .cardContent p {
+  font-size: 16px;
+  font-weight: normal;
+  color: #000;
+}
+@media (min-width: 1200px) {
+  .PromoteBrandNew .cardWrapper .cardContent p {
+    font-size: 18px;
+  }
+}
+@media (min-width: 1560px) {
+  .PromoteBrandNew .cardWrapper .cardContent p {
+    font-size: 24px;
+  }
+}
+.PromoteBrandNew .cardWrapper .cardContent .imageWrap {
+  width: 100%;
+  display: block;
+}
+@media (min-width: 991px) {
+  .PromoteBrandNew .cardWrapper .cardContent .imageWrap {
+    display: none;
+  }
+}
+.PromoteBrandNew .cardWrapper .cardContent .imageWrap figure {
+  position: relative;
+  padding-bottom: 72%;
+  margin: 0;
+  overflow: hidden;
+}
+.PromoteBrandNew .cardWrapper .cardContent .imageWrap figure img {
+  border-radius: 10px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -webkit-transition: all ease 0.3s;
+  transition: all ease 0.3s;
+  will-change: transform;
+}
+@media (min-width: 1200px) {
+  .PromoteBrandNew .cardWrapper .cardContent .imageWrap figure img {
+    border-radius: 30px;
+  }
+}
+.PromoteBrandNew .cardWrapper .cardContent .promotes-labels {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 50px;
+}
+@media (min-width: 768px) {
+  .PromoteBrandNew .cardWrapper .cardContent .promotes-labels {
+    gap: 23px;
+  }
+}
+.PromoteBrandNew .cardWrapper .cardContent .promotes-labels .btn {
+  padding: 13px 43px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 32px;
+  border-color: transparent;
+  color: #fff;
+}
+@media (min-width: 768px) {
+  .PromoteBrandNew .cardWrapper .cardContent .promotes-labels .btn {
+    font-size: 18px;
+  }
+}
+@media (min-width: 1024px) {
+  .PromoteBrandNew .cardWrapper .cardContent .promotes-labels .btn {
+    font-size: 20px;
+  }
+}
+.PromoteBrandNew .cardWrapper .cardContent .promotes-labels .btn.package {
+  background-color: #004600;
+}
+.PromoteBrandNew .cardWrapper .cardContent .promotes-labels .btn.stciker {
+  background-color: #005C2B;
+}
+.PromoteBrandNew .cardWrapper .cardContent .promotes-labels .btn.label {
+  background-color: #049548;
+}
+.PromoteBrandNew .cardWrapper .imageWrap {
+  width: 100%;
+  max-width: 100%;
+  display: none;
+}
+@media (min-width: 991px) {
+  .PromoteBrandNew .cardWrapper .imageWrap {
+    max-width: 400px;
+    display: block;
+  }
+}
+@media (min-width: 1560px) {
+  .PromoteBrandNew .cardWrapper .imageWrap {
+    max-width: 500px;
+  }
+}
+.PromoteBrandNew .cardWrapper .imageWrap figure {
+  position: relative;
+  padding-bottom: 72%;
+  margin: 0;
+  overflow: hidden;
+}
+.PromoteBrandNew .cardWrapper .imageWrap figure img {
+  border-radius: 10px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -webkit-transition: all ease 0.3s;
+  transition: all ease 0.3s;
+  will-change: transform;
+}
+@media (min-width: 1200px) {
+  .PromoteBrandNew .cardWrapper .imageWrap figure img {
+    border-radius: 30px;
+  }
+}

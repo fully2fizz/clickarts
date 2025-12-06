@@ -1,0 +1,51 @@
+.OrderOnline {
+  position: relative;
+}
+.OrderOnline .wrapper {
+  width: 100%;
+  background: -webkit-gradient(linear, right top, left top, from(rgb(1, 51, 24)), color-stop(50%, rgb(1, 102, 49)), color-stop(98%, rgb(1, 51, 24)));
+  background: linear-gradient(270deg, rgb(1, 51, 24) 0%, rgb(1, 102, 49) 50%, rgb(1, 51, 24) 98%);
+  padding: 30px 16px;
+  border-radius: 15px;
+  color: #FFFFFF;
+  text-align: center;
+}
+@media (min-width: 991px) {
+  .OrderOnline .wrapper {
+    padding: 40px 20px;
+    border-radius: 30px;
+  }
+}
+.OrderOnline .wrapper .wrapContent {
+  width: 100%;
+  max-width: 885px;
+  margin: 0 auto;
+}
+.OrderOnline .wrapper h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+@media (min-width: 991px) {
+  .OrderOnline .wrapper h2 {
+    font-size: 36px;
+  }
+}
+.OrderOnline .wrapper p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+@media (min-width: 1200px) {
+  .OrderOnline .wrapper p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+}
+.OrderOnline .wrapper p strong {
+  font-weight: bold;
+}
+.OrderOnline .wrapper p:last-child {
+  margin-bottom: 0;
+}

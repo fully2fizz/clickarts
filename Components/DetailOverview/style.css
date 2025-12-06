@@ -1,0 +1,206 @@
+.DetailOverview {
+  padding: 0 0 50px 0;
+  position: relative;
+}
+@media (min-width: 991px) {
+  .DetailOverview {
+    padding: 0 0 100px 0;
+  }
+}
+.DetailOverview .tabWrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 25px;
+}
+.DetailOverview .tabWrap .tabBtn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  cursor: pointer;
+  color: #666;
+  position: relative;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+}
+.DetailOverview .tabWrap .tabBtn.active {
+  color: #009c4c;
+}
+.DetailOverview .tabWrap .tabBtn.active::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #009c4c;
+  border-radius: 2px 2px 0 0;
+}
+.DetailOverview .tabWrap .tabBtn:hover {
+  color: #009c4c;
+}
+.DetailOverview .tabContent {
+  margin-top: 20px;
+}
+@media (min-width: 768px) {
+  .DetailOverview .tabContent {
+    margin-top: 40px;
+  }
+}
+@media (min-width: 1560px) {
+  .DetailOverview .tabContent {
+    margin-top: 60px;
+  }
+}
+.DetailOverview .tabContent .tab-pane {
+  display: none;
+  -webkit-animation: fadeIn 0.3s ease;
+          animation: fadeIn 0.3s ease;
+}
+.DetailOverview .tabContent .tab-pane.active {
+  display: block;
+}
+.DetailOverview .tabContent .tab-pane .tabRow {
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 40px;
+}
+@media (min-width: 991px) {
+  .DetailOverview .tabContent .tab-pane .tabRow {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    gap: 80px;
+  }
+}
+@media (min-width: 1560px) {
+  .DetailOverview .tabContent .tab-pane .tabRow {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+    gap: 160px;
+  }
+}
+.DetailOverview .tabContent .tab-pane .tabRow .tabText {
+  width: 100%;
+  max-width: 760px;
+}
+@media (min-width: 1560px) {
+  .DetailOverview .tabContent .tab-pane .tabRow .tabText {
+    max-width: 963px;
+  }
+}
+.DetailOverview .tabContent .tab-pane .tabRow .tabText h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  font-weight: 700;
+  max-width: 50ch;
+}
+@media (min-width: 991px) {
+  .DetailOverview .tabContent .tab-pane .tabRow .tabText h2 {
+    font-size: 26px;
+  }
+}
+@media (min-width: 1560px) {
+  .DetailOverview .tabContent .tab-pane .tabRow .tabText h2 {
+    font-size: 32px;
+  }
+}
+.DetailOverview .tabContent .tab-pane .tabRow .tabText p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+.DetailOverview .tabContent .tab-pane .tabRow .tabText ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.DetailOverview .tabContent .tab-pane .tabRow .tabText ul li {
+  list-style-type: none;
+  text-align: 16px;
+  line-height: 1.4;
+  padding-left: 16px;
+  margin-bottom: 10px;
+  font-weight: normal;
+  position: relative;
+}
+@media (min-width: 991px) {
+  .DetailOverview .tabContent .tab-pane .tabRow .tabText ul li {
+    font-size: 18px;
+  }
+}
+.DetailOverview .tabContent .tab-pane .tabRow .tabText ul li::after {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 100%;
+  background: #000;
+  position: absolute;
+  left: 0;
+  top: 12px;
+}
+.DetailOverview .tabContent .tab-pane .tabRow .tabImage {
+  width: 100%;
+}
+.DetailOverview .tabContent .tab-pane .tabRow .tabImage figure {
+  position: relative;
+  padding-bottom: 67%;
+}
+.DetailOverview .tabContent .tab-pane .tabRow .tabImage figure img {
+  border-radius: 10px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -webkit-transition: all ease 0.3s;
+  transition: all ease 0.3s;
+  will-change: transform;
+}
+
+@-webkit-keyframes fadeIn {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(5px);
+            transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+            transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    -webkit-transform: translateY(5px);
+            transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+            transform: translateY(0);
+  }
+}

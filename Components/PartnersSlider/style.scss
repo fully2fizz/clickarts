@@ -1,0 +1,49 @@
+@import "../../mixin/mixin.scss";
+
+
+.partnerslider-section{
+    padding: 40px 0;
+
+    @include min(992){
+        padding: 100px 0    ;
+    }
+
+    .title{
+        color: #E12827;
+        font-weight: 700;
+        font-size: 40px;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .partnerswiper, .partnerswiper2{
+        .swiper-wrapper{
+            transition-timing-function:linear;
+
+            .swiper-slide{
+                width: 100%;
+                max-width: 250px;
+            }
+        }
+    }
+
+    .partnerswiper{
+        margin-bottom: 50px;
+    }
+
+ 
+    .image-wrap{
+        position: relative;
+        width: 100%;
+        
+        figure{
+            position: relative;
+            margin: 0;
+            padding-bottom: 48%;
+
+            img{
+                object-fit: contain;
+            }
+        }
+    }
+}

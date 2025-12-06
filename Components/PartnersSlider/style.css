@@ -1,0 +1,39 @@
+.partnerslider-section {
+  padding: 40px 0;
+}
+@media (min-width: 992px) {
+  .partnerslider-section {
+    padding: 100px 0;
+  }
+}
+.partnerslider-section .title {
+  color: #E12827;
+  font-weight: 700;
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.partnerslider-section .partnerswiper .swiper-wrapper, .partnerslider-section .partnerswiper2 .swiper-wrapper {
+  -webkit-transition-timing-function: linear;
+          transition-timing-function: linear;
+}
+.partnerslider-section .partnerswiper .swiper-wrapper .swiper-slide, .partnerslider-section .partnerswiper2 .swiper-wrapper .swiper-slide {
+  width: 100%;
+  max-width: 250px;
+}
+.partnerslider-section .partnerswiper {
+  margin-bottom: 50px;
+}
+.partnerslider-section .image-wrap {
+  position: relative;
+  width: 100%;
+}
+.partnerslider-section .image-wrap figure {
+  position: relative;
+  margin: 0;
+  padding-bottom: 48%;
+}
+.partnerslider-section .image-wrap figure img {
+  -o-object-fit: contain;
+     object-fit: contain;
+}

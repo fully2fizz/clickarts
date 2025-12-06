@@ -1,0 +1,159 @@
+@import "../../mixin/mixin.scss";
+
+
+.promotebrand-section {
+    padding: 25px 0;
+
+    @include min(992){
+        padding: 50px 0;
+    }
+
+    .promoteswiper {
+        padding-bottom: 50px;
+
+        .swiper-pagination-bullet {
+            width: 10px;
+            height: 10px;
+            transition: all ease 0.3s;
+            margin: 0 10px;
+
+            &.swiper-pagination-bullet-active {
+                background-color: #004600;
+                transform: scale(1.4);
+            }
+        }
+
+        .swiper-horizontal>.swiper-pagination-bullets,
+        .swiper-pagination-bullets.swiper-pagination-horizontal,
+        .swiper-pagination-custom,
+        .swiper-pagination-fraction {
+            bottom: 0;
+
+        }
+    }
+
+    .promotecard {
+        background: linear-gradient(90deg, rgba(2, 153, 73, 1) 0%, rgba(1, 51, 24, 1) 100%);
+        color: #Fff;
+        border-radius: 32px;
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column-reverse;
+
+        @include min(992) {
+            flex-direction: row;
+        }
+
+        @include hover {
+            .promote-image {
+                figure {
+                    img {
+                        transform: scale(1.05);
+                    }
+                }
+            }
+        }
+
+        .promote-content {
+            padding: 23px 0;
+            padding-left: 22px;
+            width: 100%;
+
+            @include min(768) {
+                padding: 43px 0;
+                padding-left: 43px;
+
+            }
+
+            @include min(992) {
+                max-width: 79%;
+                padding: 53px 0;
+                padding-left: 52px;
+
+            }
+        }
+
+        .promote-title {
+            font-size: 30px;
+            font-weight: 600;
+            margin-bottom: 31px;
+
+            @include min(768) {
+                font-size: 35px;
+                max-width: 80%;
+                margin-bottom: 41px;
+
+            }
+
+            @include min(1400) {
+                font-size: 48px;
+                margin-bottom: 51px;
+
+            }
+        }
+
+        .promotes-labels {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+
+            @include min(768) {
+                gap: 23px;
+
+            }
+
+            .btn {
+                padding: 13px 43px;
+                font-size: 16px;
+                font-weight: 600;
+                border-radius: 32px;
+                border-color: transparent;
+                color: #fff;
+
+                @include min(768) {
+                    font-size: 18px;
+                }
+
+                @include min(1024){
+                    font-size: 20px;
+
+                }
+
+                &.package {
+                    background-color: #004600;
+                }
+
+                &.stciker {
+                    background-color: #005C2B;
+                }
+
+                &.label {
+                    background-color: #049548;
+                }
+            }
+        }
+
+        .promote-image {
+            width: 100%;
+
+            @include min(992) {
+                max-width: 21%;
+            }
+
+            figure {
+                position: relative;
+                margin: 0;
+                width: 100%;
+                height: 100%;
+                border-radius: 32px;
+                overflow: hidden;
+                padding-bottom: 100%;
+
+                img {
+                    transition: all ease 0.5s;
+                    will-change: transform;
+                }
+            }
+        }
+    }
+}

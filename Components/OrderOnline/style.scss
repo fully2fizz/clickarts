@@ -1,0 +1,48 @@
+@import "../../mixin/mixin.scss";
+
+.OrderOnline {
+  position: relative;
+
+  .wrapper {
+      width: 100%;
+      background: linear-gradient(270deg, rgba(1, 51, 24, 1) 0%, rgba(1, 102, 49, 1) 50%, rgba(1, 51, 24, 1) 98%);
+      padding: 30px 16px;
+      border-radius: 15px;
+      color: #FFFFFF;
+      text-align: center;
+      @include min(991) {
+          padding: 40px 20px;
+          border-radius: 30px;
+      }
+      .wrapContent {
+        width: 100%;
+        max-width: 885px; 
+        margin: 0 auto;
+      }
+    h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+
+    @include min(991) {
+        font-size: 36px;
+    }
+    }
+    p {
+        font-size: 16px;
+        margin-bottom: 20px;
+        font-weight: normal;
+        @include min(1200) {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        strong {
+            font-weight: bold;
+        }
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+  }
+}

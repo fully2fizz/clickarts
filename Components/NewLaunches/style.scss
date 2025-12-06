@@ -1,0 +1,221 @@
+@import "../../mixin/mixin.scss";
+
+.newlaunches-section {
+    padding: 50px 0;
+    overflow: hidden;
+
+    .newlaunches-navigation {
+        display: flex;
+        justify-content: center;
+        column-gap: 14px;
+        margin-top: 30px;
+        position: absolute;
+        top: 50%;
+        z-index: 2;
+        pointer-events: none;
+        width: 100%;
+        transform: translateY(-50%);
+
+
+        @include min(992) {
+            margin-bottom: 30px;
+            margin-top: 0;
+            justify-content: space-between;
+
+        }
+
+        .custom-swiper-button-prev,
+        .custom-swiper-button-next {
+            transition: all ease 0.5s;
+            pointer-events: auto;
+            background-color: #000;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            @include hover {
+                transform: scale(1.05);
+            }
+
+            svg {
+                width: 32px;
+            }
+        }
+
+        .custom-swiper-button-next {
+
+            svg {
+                transform: scale(-1);
+            }
+        }
+    }
+
+
+    .nw-sliderwrapper {
+        .nw-column-left {
+            width: 100%;
+
+            @include min(992) {
+                max-width: 29.2%;
+            }
+        }
+
+        .nw-column-right {
+            width: 100%;
+
+            @include min(992) {
+                max-width: 70.8%;
+                padding-left: 32px;
+            }
+
+            @include min(1400) {
+                padding-left: 52px;
+
+            }
+        }
+    }
+
+
+    // .newlaunchesswiper {
+    //     padding-left: 52px;
+    // }
+
+    .newlaunch-card {
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        height: 100%;
+
+
+
+        .image-wrap {
+            position: relative;
+
+            figure {
+                margin: 0;
+                position: relative;
+                padding-bottom: 71.7%;
+
+                img {
+                    transition: all ease 0.5s;
+                    will-change: transform;
+                }
+
+            }
+
+            .image-title {
+                position: absolute;
+                bottom: 0;
+                width: 100%;
+                background-color: rgba(0, 0, 0, 0.5);
+                padding: 4px 0;
+                text-align: center;
+                font-size: 16px;
+                font-weight: 600;
+                color: #Fff;
+                margin: 0;
+                line-height: 1.5;
+
+                @include min(992) {
+                    font-size: 18px;
+                }
+
+                @include min(1400) {
+                    font-size: 24px;
+
+                }
+
+            }
+        }
+
+        .newlaunch-hovercard {
+            width: 100%;
+            height: 100%;
+            margin-bottom: 30px;
+
+            @include min(992) {
+                padding-block: 10px;
+            }
+
+            @include min(1400) {
+                padding-block: 24px;
+
+            }
+
+            @include min(992) {
+                background-color: #96EB78;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+
+
+            .newlaunch-title {
+                color: #007737;
+                font-weight: 800;
+                font-size: 30px;
+                margin-bottom: 10px;
+                line-height: 1.2;
+
+
+                @include min(992) {
+                    padding-inline: 24px;
+                    margin-bottom: 10px;
+                    font-size: 26px;
+                    line-height: 1.1;
+                }
+
+                @include min(1400) {
+                    font-size: 40px;
+                }
+            }
+
+            .newlaunch-description {
+                font-weight: 600;
+                font-size: 20px;
+
+                @include min(992) {
+                    padding-inline: 24px;
+                    font-size: 18px;
+                }
+
+                @include min(1400) {
+                    font-size: 24px;
+
+                }
+            }
+
+            .shop-link {
+                padding: 15px 0;
+                background-color: #fff;
+                text-align: center;
+                font-weight: 600;
+                font-size: 18px;
+                text-decoration: none;
+                color: #000;
+                display: block;
+                width: 100%;
+
+                @include min(992) {
+                    font-size: 20px;
+                    padding: 10px 0;
+
+                }
+
+                @include min(1400) {
+                    font-size: 24px;
+                    padding: 15px 0;
+
+                }
+            }
+        }
+    }
+
+    .shop-link {
+        margin-inline: auto;
+    }
+}

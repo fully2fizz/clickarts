@@ -1,0 +1,89 @@
+.Accordion {
+  padding: 100px 0;
+  position: relative;
+}
+@media (min-width: 991px) {
+  .Accordion {
+    padding: 50px 0;
+  }
+}
+.Accordion h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #000;
+  text-align: center;
+}
+@media (min-width: 991px) {
+  .Accordion h2 {
+    font-size: 36px;
+  }
+}
+.Accordion .accordionWrap {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.Accordion .accordionItem {
+  background: #f3f3f3;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  -webkit-transition: 0.3s ease;
+  transition: 0.3s ease;
+}
+.Accordion .accordionHeader {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  cursor: pointer;
+}
+.Accordion .accordionHeader .title {
+  text-align: left;
+}
+.Accordion .accordionHeader .icon {
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  color: #999;
+  -webkit-transition: -webkit-transform 0.3s ease;
+  transition: -webkit-transform 0.3s ease;
+  transition: transform 0.3s ease;
+  transition: transform 0.3s ease, -webkit-transform 0.3s ease;
+}
+.Accordion .accordionHeader .icon img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.Accordion .accordionItem.active .accordionHeader .icon {
+  -webkit-transform: rotate(45deg);
+          transform: rotate(45deg);
+}
+.Accordion .accordionContent {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 20px;
+  -webkit-transition: max-height 0.4s ease;
+  transition: max-height 0.4s ease;
+}
+.Accordion .accordionContent p {
+  margin-bottom: 0;
+}
+.Accordion .accordionItem.active .accordionContent {
+  padding: 0 20px 20px 20px;
+  max-height: 300px;
+}

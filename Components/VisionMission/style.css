@@ -1,0 +1,57 @@
+.VisionMission {
+  position: relative;
+}
+
+.cardWraper {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+@media (min-width: 768px) {
+  .cardWraper {
+    -ms-grid-columns: 1fr 30px 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+.cardWraper .card {
+  background-color: #F5F5F5;
+  padding: 30px 15px;
+  border-radius: 15px;
+  text-align: center;
+  border: none;
+}
+@media (min-width: 991px) {
+  .cardWraper .card {
+    padding: 30px 16px;
+    border-radius: 30px;
+  }
+}
+.cardWraper .card h3 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #000;
+}
+@media (min-width: 991px) {
+  .cardWraper .card h3 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+}
+.cardWraper .card p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+@media (min-width: 1200px) {
+  .cardWraper .card p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+}
+.cardWraper .card p strong {
+  font-weight: bold;
+}

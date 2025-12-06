@@ -1,0 +1,161 @@
+@import "../../mixin/mixin.scss";
+
+.DetailOverview {
+  padding: 0 0 50px 0;
+  position: relative;
+  @include min(991) {
+    padding: 0 0 100px 0;
+  }
+  .tabWrap {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 25px;
+
+    .tabBtn {
+      background: none;
+      border: none;
+      font-size: 16px;
+      font-weight: 600;
+      padding: 12px 24px;
+      cursor: pointer;
+      color: #666;
+      position: relative;
+      transition: 0.3s ease;
+
+      &.active {
+        color: #009c4c;
+
+        &::after {
+          content: "";
+          position: absolute;
+          bottom: -1px;
+          left: 0;
+          right: 0;
+          height: 3px;
+          background: #009c4c;
+          border-radius: 2px 2px 0 0;
+        }
+      }
+
+      &:hover {
+        color: #009c4c;
+      }
+    }
+  }
+
+  .tabContent {
+    margin-top: 20px;
+    @include min(768) {
+        margin-top: 40px;
+    }
+    @include min(1560) {
+        margin-top: 60px;
+    }
+    .tab-pane {
+      display: none;
+      animation: fadeIn 0.3s ease;
+
+      &.active {
+        display: block;
+      }
+
+      .tabRow {
+         flex-direction: column;
+        gap: 40px;
+        @include min(991) {
+            display: flex;
+            align-items: flex-start;
+            flex-direction: row;
+            gap: 80px;
+        }
+        @include min(1560) {
+            display: flex;
+            align-items: flex-start;
+            flex-direction: row;
+            gap: 160px;
+          }
+       
+        .tabText {
+          width: 100%;
+          max-width: 760px;
+          @include min(1560) {
+            max-width: 963px;
+          }
+          h2 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            font-weight: 700;
+            max-width: 50ch;
+            @include min(991) {
+                font-size: 26px;
+            }
+             @include min(1560) {
+                font-size: 32px;
+            }
+          }
+          p {
+            margin-bottom: 10px;
+            line-height: 1.6;
+          }
+          ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            li {
+              list-style-type: none;
+             text-align: 16px;
+            line-height: 1.4;
+            padding-left: 16px;
+            margin-bottom: 10px;
+            font-weight: normal;
+            position: relative;
+            @include min(991) {
+              font-size: 18px;
+            }
+            &::after {
+              content: '';
+              width: 4px;
+              height: 4px;
+              border-radius: 100%;
+              background: #000;
+              position: absolute;
+              left: 0;
+              top: 12px;
+            }
+            }
+          }
+        }
+
+        .tabImage {
+            width: 100%;
+            figure {
+                position: relative;
+                padding-bottom: 67%;
+                img {
+                  border-radius: 10px;
+                   position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    transition: all ease 0.3s;
+                    will-change: transform;
+                }
+            }
+        }
+      }
+    }
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

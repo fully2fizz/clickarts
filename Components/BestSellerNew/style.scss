@@ -1,0 +1,93 @@
+@import "../../mixin/mixin.scss";
+
+.bestSellerNew {
+    padding: 50px 0;
+    position: relative;
+    overflow: hidden;
+    @include min(1200) {
+        padding: 100px 0;
+    }
+    .title {
+        margin-bottom: 25px;
+        @include min(1200) {
+            margin-bottom: 50px;
+        }
+        h2 {
+            font-size: 28px;
+            color: #000;
+            font-weight: bold;
+            text-align: center;
+             @include min(991) {
+                font-size: 32px;
+            }
+            @include min(1200) {
+                font-size: 40px;
+            }
+        }
+    }
+   .sellerGrid {
+  display: grid;
+  grid-template-columns: 1fr; // Mobile: 1 column
+  gap: 20px;
+
+  @include min(568) {
+    grid-template-columns: repeat(2, 1fr); // Tablet: 2 columns
+    gap: 24px;
+  }
+
+  @include min(991) {
+    grid-template-columns: repeat(3, 1fr); // Desktop: 3 columns
+    gap: 40px;
+  }
+
+  > div {
+    text-align: center; // Optional for centering content
+  }
+
+  .gridImage {
+    margin-bottom: 20px;
+
+    figure {
+      position: relative;
+      padding-bottom: 62%; // maintain aspect ratio
+      margin: 0;
+      overflow: hidden;
+
+      img {
+        border-radius: 10px;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: all ease 0.3s;
+        will-change: transform;
+
+        @include min(1200) {
+          border-radius: 30px;
+        }
+
+        &:hover {
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+
+  .cardTitle {
+    margin: 0 auto;
+
+    h4 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #000;
+
+      @include min(1200) {
+        font-size: 22px;
+      }
+    }
+  }
+}
+
+}

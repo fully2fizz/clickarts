@@ -1,0 +1,107 @@
+.AboutBanner {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  padding: 40px 0;
+  background-image: url(../../public/images/aboutPage/banner-bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: #ffffff;
+}
+
+.bannerWrap {
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: end;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 16px;
+}
+@media (min-width: 991px) {
+  .bannerWrap {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+  }
+}
+.bannerWrap .contentWrap {
+  width: 100%;
+  max-width: 100%;
+}
+@media (min-width: 991px) {
+  .bannerWrap .contentWrap {
+    max-width: 60%;
+  }
+}
+.bannerWrap .contentWrap .subTitle {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+  margin-bottom: 10px;
+}
+@media (min-width: 991px) {
+  .bannerWrap .contentWrap .subTitle {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+}
+.bannerWrap .contentWrap h1 {
+  font-size: 32px;
+  font-weight: bolder;
+  color: #000;
+  margin-bottom: 30px;
+  line-height: 1.3;
+  max-width: 18ch;
+}
+.bannerWrap .contentWrap h1 span {
+  color: #029949;
+  font-size: 32px;
+  font-weight: bolder;
+}
+@media (min-width: 991px) {
+  .bannerWrap .contentWrap h1 span {
+    font-size: 64px;
+  }
+}
+@media (min-width: 991px) {
+  .bannerWrap .contentWrap h1 {
+    font-size: 64px;
+    margin-bottom: 50px;
+  }
+}
+.bannerWrap .imageWrap {
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+}
+@media (min-width: 991px) {
+  .bannerWrap .imageWrap {
+    max-width: 40%;
+  }
+}
+.bannerWrap .imageWrap figure {
+  position: relative;
+  padding-bottom: 104%;
+  margin: 0;
+  overflow: hidden;
+}
+.bannerWrap .imageWrap figure img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}

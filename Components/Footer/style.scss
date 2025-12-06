@@ -1,0 +1,402 @@
+@import "../../mixin/mixin.scss";
+
+
+.footer {
+    padding-top: 69px;
+    padding-bottom: 32px;
+    position: relative;
+
+
+    .sticky-whatsapp {
+        position: fixed;
+        bottom: 50px;
+        right: 20px;
+        z-index: 22;
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+
+        a {
+            display: block;
+            width: 100%;
+            max-width: 40px;
+
+            @include min(992){
+                          max-width: 60px;
+  
+            }
+            
+            @include hover{
+                figure{
+                    img{
+                        transform: scale(1.08);
+                    }
+                }
+            }
+
+            figure {
+                padding-bottom: 100%;
+
+                img{
+                    transition: all ease 0.3s;
+                    will-change: transform;
+                }
+
+            }
+        }
+    }
+
+    @include min(1024) {
+        padding-top: 89px;
+
+    }
+
+    @include min(1400) {
+        padding-top: 129px;
+
+    }
+
+    .bg-image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+
+        figure {
+            width: 100%;
+            height: 100%;
+
+            img {
+                object-fit: cover;
+            }
+        }
+
+
+    }
+
+    .content-wrap {
+        position: relative;
+        z-index: 2;
+        color: #fff;
+
+
+
+        .newsletter-wrapper {
+            margin-bottom: 21px;
+
+
+            @include min(1400) {
+                padding-bottom: 101px;
+            }
+
+
+            .title {
+                font-size: 40px;
+                font-weight: 600;
+
+                @include min(768) {
+                    font-size: 45px;
+
+                }
+
+                @include min(1200) {
+                    font-size: 55px;
+                }
+
+                @include min(1400) {
+                    font-size: 75px;
+                }
+            }
+
+            .newsletter-field {
+                width: 100%;
+                padding: 17px 0;
+
+                @include min(992) {
+                    max-width: 607px;
+                    margin-left: auto;
+                }
+
+                .field-wrap {
+                    display: flex;
+
+                    @include min(768) {
+                        column-gap: 26px;
+                    }
+
+                    input {
+                        background-color: #171717;
+                        box-shadow: none;
+                        border: 0px;
+                        border-bottom: 3px solid #fff;
+                        padding: 16px 13px;
+                        width: 100%;
+                        font-size: 16px;
+                        color: #fff;
+                        border-radius: 0px;
+
+                        &::placeholder {
+                            color: #4D4D4D;
+                            font-size: 16px;
+
+                        }
+
+                        &:focus-visible {
+                            outline: none;
+                        }
+                    }
+                }
+
+                .form-group {
+                    margin-top: 25px;
+                    font-size: 15px;
+                }
+
+                .form-group input {
+                    padding: 0;
+                    height: initial;
+                    width: initial;
+                    margin-bottom: 0;
+                    display: none;
+                    cursor: pointer;
+                }
+
+                .form-group label {
+                    position: relative;
+                    cursor: pointer;
+
+                    a {
+                        color: #fff;
+                    }
+                }
+
+                .form-group label:before {
+                    content: '';
+                    -webkit-appearance: none;
+                    background-color: transparent;
+                    border: 2px solid #fff;
+                    border-radius: 4px;
+                    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), inset 0px -15px 10px -12px rgba(0, 0, 0, 0.05);
+                    padding: 10px;
+                    display: inline-block;
+                    position: relative;
+                    vertical-align: middle;
+                    cursor: pointer;
+                    margin-right: 13px;
+                }
+
+                .form-group input:checked+label:after {
+                    content: '';
+                    display: block;
+                    position: absolute;
+                    top: 2px;
+                    left: 9px;
+                    width: 6px;
+                    height: 14px;
+                    border: solid #fff;
+                    border-width: 0 2px 2px 0;
+                    transform: rotate(45deg);
+                }
+            }
+        }
+
+        .menuitems-wrapper {
+
+            .main-menulist {
+                display: flex;
+                flex-wrap: wrap;
+                list-style-type: none;
+                padding-left: 0;
+                column-gap: 16px;
+                row-gap: 25px;
+
+                @include min(1400) {
+                    column-gap: 24px;
+
+                }
+
+                .colums {
+                    width: 100%;
+                    max-width: 218px;
+                }
+
+            }
+        }
+
+        .submenu {
+            h5 {
+                font-size: 18px;
+                font-weight: 500;
+                margin-bottom: 25px;
+            }
+
+            ul {
+                list-style-type: none;
+                padding-left: 0;
+
+                &.column-gap-10 {
+                    column-gap: 10px;
+                }
+
+                li {
+                    margin-bottom: 10px;
+
+                    @include min(768) {
+                        margin-bottom: 16px;
+                    }
+
+                    &:last-child {
+                        margin-bottom: 0;
+                    }
+
+                    a,
+                    p {
+                        color: #CACACA;
+                        font-weight: 400;
+                        font-size: 15px;
+                        line-height: 1.8;
+
+                        @include min(1600) {
+                            font-size: 16px;
+                        }
+                    }
+
+                    a {
+                        text-decoration: none;
+                        transition: color ease 0.3s;
+
+                        @include hover {
+                            color: #029949;
+                        }
+
+                        &.active {
+                            color: #029949;
+
+                        }
+
+                    }
+
+                    .social-icon {
+                        width: 100%;
+                        max-width: 28px;
+                        display: block;
+
+                        img {
+                            width: 100%;
+                            height: 100%;
+                        }
+                    }
+                }
+            }
+        }
+
+        .visa-image {
+            width: 100%;
+            max-width: 153px;
+            margin-top: 37px;
+            margin-bottom: 37px;
+            margin-inline: auto;
+
+            @include min(992) {
+                margin-inline: unset;
+                margin-left: auto;
+
+            }
+
+            figure {
+                position: relative;
+                margin: 0;
+                padding-bottom: 33%;
+
+                img {
+                    object-fit: cover;
+                }
+
+            }
+        }
+
+        .footer-strip {
+            p {
+                color: #828282;
+                margin: 0;
+
+                .split {
+                    margin-inline: 32px;
+                }
+
+                a {
+                    color: #828282;
+                    text-decoration: none;
+                    transition: all ease 0.3s;
+
+                    &.text-white {
+                        @include hover {
+                            color: #029949 !important;
+                        }
+                    }
+
+                    &:not(.text-white) {
+                        &:hover {
+                            color: #fff;
+                        }
+                    }
+                }
+            }
+        }
+
+
+        .accordion {
+            background-color: transparent;
+
+
+            .accordion-item,
+            .accordion-header>.accordion-button {
+                background-color: transparent;
+                border: 0px;
+                padding-inline: 0;
+            }
+
+            .accordion-item {
+                border-bottom: 1px solid #fff;
+
+            }
+
+            .accordion-item:last-of-type {
+                border-radius: 0px;
+            }
+
+            .accordion-button {
+                color: #Fff;
+                padding: 25px 0;
+                font-size: 18px;
+
+                &:focus-visible,
+                &:focus {
+                    outline: none;
+                    box-shadow: none;
+                }
+
+                &::after {
+                    filter: brightness(10);
+                }
+            }
+
+            .accordion-button:not(.collapsed) {
+                border-bottom: 0px;
+                box-shadow: none;
+
+                &::after {
+                    background-image: var(--bs-accordion-btn-icon);
+                }
+            }
+
+            .accordion-body {
+                padding-inline: 0;
+                padding-top: 0;
+            }
+        }
+
+    }
+
+}
